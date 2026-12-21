@@ -11,4 +11,4 @@
 
 <a href="https://profile-dials.vercel.app/dial"><img src="https://profile-dials.vercel.app/releases.svg" alt="Recent brand releases" width="100%"></a>
 
-<sub>Built with the colour engine from <a href="https://github.com/luxoual/token-dials">Token Dials</a>. Tokens: <a href="https://profile-dials.vercel.app/tokens.json">tokens.json</a> (DTCG) · <a href="https://profile-dials.vercel.app/CHANGELOG.md">CHANGELOG.md</a></sub>
+<sub>Built with the colour engine from <a href="https://github.com/luxoual/token-dials">Token Dials</a>. Tokens: <a href="https://profile-dials.vercel.app/tokens.json">tokens.json</a> (DTCG)</sub>
